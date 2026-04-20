@@ -1,0 +1,150 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Luminary Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 199.99,
+      "stock": 45,
+      "rating": 4.8,
+      "features": [
+        "Active Noise Cancelling",
+        "40h Battery Life",
+        "Bluetooth 5.2"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Apex Electrical Keyboard",
+      "category": "Computing",
+      "price": 129.5,
+      "stock": 12,
+      "rating": 4.6,
+      "features": ["RGB Backlit", "Brown Switches", "Aluminum Frame"]
+    },
+    {
+      "id": 3,
+      "name": "Terra Firma Hiking Boots",
+      "category": "Footwear",
+      "price": 155.0,
+      "stock": 28,
+      "rating": 4.9,
+      "features": ["Waterproof", "Vibram Sole", "Ankle Support"]
+    },
+    {
+      "id": 4,
+      "name": "Zenith Smartwatch Gen 3",
+      "category": "Wearables",
+      "price": 249.99,
+      "stock": 60,
+      "rating": 4.4,
+      "features": ["Heart Rate Monitor", "GPS", "OLED Display"]
+    },
+    {
+      "id": 5,
+      "name": "HydroFlow Steel Bottle",
+      "category": "Kitchenware",
+      "price": 34.0,
+      "stock": 150,
+      "rating": 4.7,
+      "features": ["Vacuum Insulated", "BPA Free", "1 Liter"]
+    },
+    {
+      "id": 6,
+      "name": "Aura Essential Oil Diffuser",
+      "category": "Home Decor",
+      "price": 45.99,
+      "stock": 85,
+      "rating": 4.3,
+      "features": ["Ultrasonic Mist", "7 LED Colors", "Auto-shutoff"]
+    },
+    {
+      "id": 7,
+      "name": "Velocity Pro Drone",
+      "category": "Photography",
+      "price": 899.0,
+      "stock": 8,
+      "rating": 4.9,
+      "features": ["4K Video", "3-Axis Gimbal", "Obstacle Avoidance"]
+    },
+    {
+      "id": 8,
+      "name": "Everest Backpack 40L",
+      "category": "Travel",
+      "price": 79.95,
+      "stock": 33,
+      "rating": 4.5,
+      "features": ["Laptop Sleeve", "Rain Cover", "Ergonomic Straps"]
+    },
+    {
+      "id": 9,
+      "name": "Nebula Gaming Mouse",
+      "category": "Computing",
+      "price": 59.99,
+      "stock": 110,
+      "rating": 4.7,
+      "features": ["16,000 DPI", "Programmable Buttons", "Wired"]
+    },
+    {
+      "id": 10,
+      "name": "Solaris Portable Power Bank",
+      "category": "Electronics",
+      "price": 89.0,
+      "stock": 22,
+      "rating": 4.2,
+      "features": ["20,000 mAh", "Solar Charging", "USB-C PD"]
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Silent Echo",
+      "author": "Elena Rossi",
+      "genre": "Mystery",
+      "published_year": 2023,
+      "isbn": "978-3-16-148410-0",
+      "rating": 4.7,
+      "summary": "A detective discovers a hidden message in a vintage radio that leads to a decades-old cold case."
+    },
+    {
+      "id": 2,
+      "title": "Quantum Horizon",
+      "author": "Dr. Julian Vance",
+      "genre": "Science Fiction",
+      "published_year": 2021,
+      "isbn": "978-1-23-456789-7",
+      "rating": 4.5,
+      "summary": "In a future where time is a currency, one physicist attempts to break the bank."
+    },
+    {
+      "id": 3,
+      "title": "The Midnight Gardener",
+      "author": "Sarah Thorne",
+      "genre": "Magical Realism",
+      "published_year": 2019,
+      "isbn": "978-0-98-765432-1",
+      "rating": 4.8,
+      "summary": "A story about a garden that only blooms under the light of a solar eclipse, granting wishes to those who tend it."
+    },
+    {
+      "id": 4,
+      "title": "Beyond the Iron Peak",
+      "author": "Marcus Sterling",
+      "genre": "Fantasy",
+      "published_year": 2024,
+      "isbn": "978-5-43-210987-6",
+      "rating": 4.9,
+      "summary": "An exiled prince must climb a mountain that touches the stars to reclaim his father's throne."
+    },
+    {
+      "id": 5,
+      "title": "The Art of Slow Living",
+      "author": "Min-ho Park",
+      "genre": "Non-Fiction",
+      "published_year": 2022,
+      "isbn": "978-1-11-222333-4",
+      "rating": 4.6,
+      "summary": "A guide to finding peace and productivity in an increasingly chaotic digital world."
+    }
+  ]
+}
